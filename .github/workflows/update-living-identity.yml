@@ -29,6 +29,7 @@ jobs:
           python-version: "3.x"
 
       - name: Refresh hero from live profile data
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_living_identity.py
