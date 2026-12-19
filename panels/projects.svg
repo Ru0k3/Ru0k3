@@ -11,18 +11,18 @@
 <text x="830" y="44" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">4 projects</text>
 <line x1="30" y1="58" x2="830" y2="58" stroke="#2dd4bf" stroke-opacity=".35"/>
 <rect x="30" y="78" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="48" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">rcdr-mayday</text>
-<text x="48" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">RCDR: warns before a Pod fills the node disk.</text>
-<text x="48" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">Exact node agent plus estimator controller, Hel…</text>
-<rect x="48" y="182" width="26" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="61.2" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Go</text>
+<text x="48" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">portfolio</text>
+<text x="48" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A simple showcase of my work, skills, and</text>
+<text x="48" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">creative projects.</text>
+<rect x="48" y="182" width="41" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
+<text x="68.4" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">HTML</text>
 <text x="392" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated today</text>
 <rect x="430" y="78" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="448" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">portfolio</text>
-<text x="448" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A simple showcase of my work, skills, and</text>
-<text x="448" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">creative projects.</text>
-<rect x="448" y="182" width="41" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="468.4" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">HTML</text>
+<text x="448" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">rcdr-mayday</text>
+<text x="448" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">RCDR: warns before a Pod fills the node disk.</text>
+<text x="448" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">Exact node agent plus estimator controller, Hel…</text>
+<rect x="448" y="182" width="26" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
+<text x="461.2" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Go</text>
 <text x="792" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated today</text>
 <rect x="30" y="236" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
 <text x="48" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">DexProbe</text>
