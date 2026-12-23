@@ -11,30 +11,30 @@
 <text x="830" y="44" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">4 projects</text>
 <line x1="30" y1="58" x2="830" y2="58" stroke="#2dd4bf" stroke-opacity=".35"/>
 <rect x="30" y="78" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="48" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">code-vipassana-s17-skill-ville</text>
-<text x="48" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">No description provided.</text>
-<rect x="48" y="182" width="41" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="68.4" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">code</text>
-<text x="392" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated 1d ago</text>
+<text x="48" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">cliMEM</text>
+<text x="48" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A lightweight command-line memory tool for</text>
+<text x="48" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">keeping ideas close at hand.</text>
+<rect x="48" y="182" width="55" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
+<text x="75.6" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Python</text>
+<text x="392" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated today</text>
 <rect x="430" y="78" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="448" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">portfolio</text>
-<text x="448" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A simple showcase of my work, skills, and</text>
-<text x="448" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">creative projects.</text>
-<rect x="448" y="182" width="41" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="468.4" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">HTML</text>
-<text x="792" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated 3d ago</text>
+<text x="448" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">MailDM</text>
+<text x="448" y="138" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A handy tool for managing email-driven direct</text>
+<text x="448" y="154" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">messages.</text>
+<rect x="448" y="182" width="84" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
+<text x="490" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">TypeScript</text>
+<text x="792" y="196" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated today</text>
 <rect x="30" y="236" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="48" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">rcdr-mayday</text>
-<text x="48" y="296" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">RCDR: warns before a Pod fills the node disk.</text>
-<text x="48" y="312" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">Exact node agent plus estimator controller, Hel…</text>
-<rect x="48" y="340" width="26" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="61.2" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Go</text>
-<text x="392" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated 3d ago</text>
+<text x="48" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">provider-neutral-agent-launch</text>
+<text x="48" y="296" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">Design, build, evaluate, and deploy an AI agent</text>
+<text x="48" y="312" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">without locking into one model vendor or host —…</text>
+<rect x="48" y="340" width="55" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
+<text x="75.6" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Python</text>
+<text x="392" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated today</text>
 <rect x="430" y="236" width="380" height="142" rx="12" fill="#06201e" stroke="#2dd4bf" stroke-opacity=".2"/>
-<text x="448" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">DexProbe</text>
-<text x="448" y="296" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">A practical toolkit for exploring and analyzing</text>
-<text x="448" y="312" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">decentralized exchanges.</text>
+<text x="448" y="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif" font-size="17" fill="#e6fdf6" font-weight="700">code-vipassana-s17-skill-ville</text>
+<text x="448" y="296" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8fb3aa">No description provided.</text>
 <rect x="448" y="340" width="41" height="20" rx="10" fill="#2dd4bf" fill-opacity=".12"/>
-<text x="468.4" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">Rust</text>
-<text x="792" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated 14d ago</text>
+<text x="468.4" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5eead4" text-anchor="middle">code</text>
+<text x="792" y="354" font-family="'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#8fb3aa" text-anchor="end">0 stars · updated 1d ago</text>
 </svg>
